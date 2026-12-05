@@ -22,12 +22,12 @@ public class Day45 {
         }
 
         // Pre-populate sample students
-        seats[0][0] = "Aarav";   examForms[0][0] = 'A';
-        seats[0][1] = "Priya";   examForms[0][1] = 'A'; // Intentional conflict with Aarav!
-        seats[0][3] = "Rohan";   examForms[0][3] = 'B';
-        seats[1][1] = "Meera";   examForms[1][1] = 'B';
-        seats[2][2] = "Vikram";  examForms[2][2] = 'A';
-        seats[2][3] = "Ananya";  examForms[2][3] = 'B';
+        seats[0][0] = "JACK";   examForms[0][0] = 'A';
+        seats[0][1] = "ALEX";   examForms[0][1] = 'A'; // Intentional conflict with Aarav!
+        seats[0][3] = "RUTH";   examForms[0][3] = 'B';
+        seats[1][1] = "MANDY";   examForms[1][1] = 'B';
+        seats[2][2] = "VICKY";  examForms[2][2] = 'A';
+        seats[2][3] = "MICKEY";  examForms[2][3] = 'B';
 
         boolean running = true;
         System.out.println("=== CLASSROOM EXAM SEATING & PROCTOR VALIDATOR ===");
