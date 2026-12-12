@@ -108,7 +108,7 @@ public class Day53 {
                 }
 
                 if (cassettesRefilled > 0) {
-                    System.out.printf("🚐 Network Replenishment Complete: Topped up %d low cassette(s) with ₹%,d.\n",
+                    System.out.printf("Network Replenishment Complete: Topped up %d low cassette(s) with ₹%,d.\n",
                             cassettesRefilled, totalCashLoaded);
                 } else {
                     System.out.println("No cassettes were below the " + lowNoteThreshold + "-note alert threshold.");
@@ -193,7 +193,7 @@ public class Day53 {
         for (int r = 0; r < atms.length; r++) {
             for (int c = 0; c < denoms.length; c++) {
                 if (cassettes[r][c] < alertLimit) {
-                    System.out.printf("🚨 LOW CASSETTE: %-20s — ₹%-4d has only %d note(s) left!\n",
+                    System.out.printf("LOW CASSETTE: %-20s — ₹%-4d has only %d note(s) left!\n",
                             atms[r], denoms[c], cassettes[r][c]);
                     alertCount++;
                 }
