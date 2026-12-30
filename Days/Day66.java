@@ -96,7 +96,7 @@ public class Day66 {
     static boolean inBounds(int b, int c, String[][] grid) {
         return b >= 0 && b < grid.length && c >= 0 && c < grid[b].length;
     }
-4
+
 
     static void printGrid(String[] banks, int[] maxDays, String[][] ids, int[][] days) {
         System.out.println("\nBank (Limit)        | L1         | L2         | L3         | L4");
